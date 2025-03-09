@@ -14,6 +14,8 @@ Please refer to [Official documentation for Tvheadend](https://docs.tvheadend.or
 There are various ways for setting up a Tvheadend server. 
 You can easily set up a server with [Docker](https://hub.docker.com/r/linuxserver/tvheadend).
 
+### Who should use TVHplayer?
+If you have a Tvheadend server and would like to watch TV or schedule recordings on your PC, TVHplayer is for you. 
 
 ## Features
 
