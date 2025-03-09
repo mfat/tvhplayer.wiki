@@ -21,20 +21,20 @@ TVHplayer is for users who already have a working Tvheadend server and would lik
 - Schedule recordings
 - Record locally on your computer
 - User-friendly interface
-- **Free** and open-source
-- **Cross-platform:** TVHplayer works on Linux, macOS, and Windows
+- Free and open-source
+- Cross-platform: TVHplayer works on Linux, macOS, and Windows
 
 ## Getting Started
 
 ### Installation
-To install TVHplayer, download the app from the [official website](https://example.com) or [Flathub](https://flathub.org/).
+To install TVHplayer, download the app from the [official website](https://github.com/mfat/tvhplayer) or [Flathub](https://flathub.org/).
 
 ### Connecting to Tvheadend
 To connect TVHplayer to your Tvheadend server:
 
 1. Open the TVHplayer app.
 2. Click the small cog icon above the channel list to add your server.
-3. Enter the IP address and port number of your Tvheadend server (including `http://` or `https://`).
+3. Enter the address and port number of your Tvheadend server (including `http://` or `https://`).
 4. Enter your Tvheadend username and password.
 5. Save the settings and test the connection.
 
