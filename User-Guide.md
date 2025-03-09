@@ -9,10 +9,13 @@ TVHPlayer is a user-friendly application designed for streaming and recording li
 
 > ⚠️ TVHPlayer does not provide a built-in server. You must set up your own Tvheadend server to use this app. See below for setup instructions.
 
-### What is Tvheadend?
-Tvheadend is a TV streaming server that enables you to watch and record live TV. In modern terms, it allows you to "stream" live TV from a tuner to the network and watch television on your devices. It works by receiving TV signals from a tuner (such as an HDHomeRun or a USB DVB device) or an M3U playlist (for IPTV) and then streaming the channels to devices like TVHPlayer.
+#### What is Tvheadend?
+_Tvheadend is a TV streaming server that enables you to watch and record live TV. In modern terms, it allows you to "stream" live TV from a tuner to the network and watch television on your devices. It works by receiving TV signals from a tuner (such as an HDHomeRun or a USB DVB device) or an M3U playlist (for IPTV) and then streaming the channels to devices like TVHPlayer._
 
-For more details, refer to the [official Tvheadend documentation](https://tvheadend.org/). There are multiple ways to set up a Tvheadend server, including an easy setup using Docker.
+_For more details, refer to the [official Tvheadend documentation](https://tvheadend.org/). There are multiple ways to set up a Tvheadend server, including an easy setup using Docker._
+
+### Who is TVHplayer for?
+TVHplayer is for users who already have a working Tvheadend server and woud like to watch/record live TV on PC.
 
 ## Features
 - Stream live TV channels
