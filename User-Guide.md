@@ -32,8 +32,8 @@ To install TVHplayer, download the app from the [official website](https://githu
 ### Connecting to Tvheadend
 To connect TVHplayer to your Tvheadend server:
 
-1. Open the TVHplayer app.
-2. Click the small cog icon above the channel list to add your server.
+1. Make sure both digest and plane authentication are enabled in your server.
+2. Open TVHplayer and click the small cog icon above the channel list to add your server.
 3. Enter the address and port number of your Tvheadend server (including `http://` or `https://`).
 4. Enter your Tvheadend username and password.
 5. Save the settings and test the connection.
