@@ -5,7 +5,7 @@ This guide will help you learn how to use [TVHplayer](https://github.com/mfat/tv
 ### What is TVHplayer?
 TVHplayer is a user-friendly application designed for streaming and recording live TV content. It is a desktop client app for [Tvheadend](https://tvheadend.org/), a popular open-source TV streaming server.
 
-> ⚠️ **TVHplayer does not provide a built-in server. You must set up your own Tvheadend server to use this app. See below for more information.**
+> ⚠️ **TVHplayer does provide a built-in server, but no channels. You must set up your own tuner/iptv playlist to use this app. See below for more information.**
 
 #### What is Tvheadend?
 _[Tvheadend](https://tvheadend.org/) is a TV streaming server that enables you to watch and record live TV. In modern terminology, it allows you to "stream" live TV from a tuner to the network and watch television on your devices. It works by receiving TV signals from a tuner (such as an HDHomeRun or a USB DVB device) or an M3U playlist (for IPTV) and then streaming the channels to devices like TVHPlayer._
